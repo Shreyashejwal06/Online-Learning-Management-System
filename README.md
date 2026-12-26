@@ -1,13 +1,11 @@
-# Online Learning Management System
-
-## Set A - Agile Project Management
+## Set B - Food Delivery Mobile Application
 
 ### Practical Topics
 1. User Stories
-2. MoSCoW Prioritisation
-3. Sprint Planning
-4. MVP Features
+2. WSJF Prioritisation
+3. Three Sprint Release Plan
+4. MVP Scope
 5. Project Roadmap
 
 ### Practical File
-[Click Here to View Set A](Set-A-Online-Learning.md)
+[Click Here to View Set B](Set-B-Food-Delivery.md)
